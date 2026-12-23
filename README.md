@@ -32,4 +32,5 @@ Combino más de 10 años de experiencia en operaciones, análisis de procesos y 
 
 ### 📫 Contacto
 - 📧 **Email:** `drichiefernandez@gmail.com`
+- 🔗 **LinkedIn:** [linkedin.com/in/ricardo-fernandez-420745363](https://www.linkedin.com/in/ricardo-fernandez-420745363)
 - 💻 **GitHub:** [github.com/drichiefernandez-web](https://github.com/drichiefernandez-web)
